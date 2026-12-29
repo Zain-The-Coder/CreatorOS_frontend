@@ -4,7 +4,7 @@ import './GoogleAuthButton.css';
 export default function GoogleAuthButton() {
   const handleGoogleLogin = () => {
     localStorage.setItem('isGoogleLogin', 'true');
-    const baseURL = import.meta.env.VITE_API_BASE_URL || 'https://creatoros-production-a42f.up.railway.app';
+    const baseURL = import.meta.env.VITE_API_BASE_URL || 'https://creatoros-1lfx.onrender.com';
     window.location.href = `${baseURL}/auth/google`.replace(/([^:]\/)\/+/g, "$1");
   };
 

@@ -2,7 +2,7 @@ import axiosInstance from './axiosInstance';
 import axios from 'axios';
 
 const aiAxiosInstance = axios.create({
-  baseURL: import.meta.env.VITE_AI_API_BASE_URL || 'https://creatoros-chatbot.onrender.com/',
+  baseURL: (import.meta.env.VITE_AI_API_BASE_URL || 'https://creatoros-chatbot.onrender.com').replace(/\/+$/, ''),
   withCredentials: true,
 });
 
